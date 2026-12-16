@@ -1,9 +1,9 @@
 {
-  "version": "0.25.1",
+  "version": "0.25.2",
   "codename": "Shamir",
-  "released": "2026-11-06",
-  "status": "tmpfiles-fix",
-  "notes": "v0.25.1-Shamir (bugfix): /etc/tmpfiles.d/pdfhorse.conf maakt /tmp/pdfhorse bij het opstarten aan; zonder die map faalde pdfhorse.service met 226/NAMESPACE (ReadWritePaths) in een eindeloze herstartlus.",
+  "released": "2026-12-16",
+  "status": "kopregel-fix",
+  "notes": "v0.25.2-Shamir (bugfix): kopregel toont de serverversie (stond vast op v0.21.0 — Bienz); versietest controleert vorm i.p.v. vast getal.",
   "theme": "PDF-pioniers (+ crypto-pioniers voor PoA-iteraties)",
-  "history": "v0.25.0-Shamir: OpenPGP identity-binding. v0.24.0-Rivest: claim-v2 + match-rapport (2 pagina's elk, verdict-box, table-helper, per-laag evidence comparison). v0.23.0-Diffie: pHash 16x16 dCT+dHash + elastic match + verdict %. v0.22.0-Merkle: Hashing-tab + PoA (file/conceptueel/8x8-perceptueel + OTS + watermerk + rapport). v0.21.0-Bienz: Watermerk document-payload modus. v0.20.1-Wozencraft: E2E 6/6 + null-safe lees-fix. v0.20.0-Wozencraft: Geavanceerd-tab (payload+keypair). v0.19.0-Geschke: Watermerk-tab. v0.18.0-Oberdiek: AUTO op platte PDF's."
+  "history": "v0.25.1-Shamir: tmpfiles.d voor /tmp/pdfhorse. v0.25.0-Shamir: OpenPGP identity-binding. v0.24.0-Rivest: claim-v2 + match-rapport (2 pagina's elk, verdict-box, table-helper, per-laag evidence comparison). v0.23.0-Diffie: pHash 16x16 dCT+dHash + elastic match + verdict %. v0.22.0-Merkle: Hashing-tab + PoA (file/conceptueel/8x8-perceptueel + OTS + watermerk + rapport). v0.21.0-Bienz: Watermerk document-payload modus. v0.20.1-Wozencraft: E2E 6/6 + null-safe lees-fix. v0.20.0-Wozencraft: Geavanceerd-tab (payload+keypair). v0.19.0-Geschke: Watermerk-tab. v0.18.0-Oberdiek: AUTO op platte PDF's."
 }

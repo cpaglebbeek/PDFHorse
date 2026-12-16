@@ -3,6 +3,16 @@
 > Versie-historie. Formaat: [Keep a Changelog](https://keepachangelog.com/) op hoofdlijnen, met PDFHorse-eigen codenamen (thema: PDF-pioniers).
 > Bijgewerkt bij elke release. Datums = release naar `main`.
 
+## [v0.25.2-Shamir] — 2026-12-16
+
+### Bugfix
+
+- **Kopregel liep achter:** bovenaan stond vast "v0.21.0 — Bienz" (sinds 0.22 niet bijgewerkt). Nu vult `app.js` de kop
+  met de versie uit `/api/health` (`#pdfh-versie`); de tekst in de HTML is alleen de beginwaarde.
+- **Versietest** `test_version_bumped_to_0_25_0_shamir` eiste letterlijk 0.25.0 en faalde sinds 0.25.1 → nu
+  `test_version_json_geldig_en_shamir` (geldige x.y.z + codenaam).
+- Live liep sinds juni op 0.22.0; 16-12 naar 0.25.1 en daarna 0.25.2 uitgerold.
+
 ## [v0.25.1-Shamir] — 2026-11-06
 
 ### Bugfix

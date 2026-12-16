@@ -253,10 +253,11 @@ def test_i18n_has_identity_keys() -> None:
 # ---------- version.json -----------------------------------------------------
 
 
-def test_version_bumped_to_0_25_0_shamir() -> None:
+def test_version_json_geldig_en_shamir() -> None:
+    """v0.25.2: geen vast getal meer (faalde sinds 0.25.1) — geldige x.y.z en de codenaam van deze reeks."""
     vj = ROOT / "version.json"
     data = json.loads(vj.read_text(encoding="utf-8"))
-    assert data.get("version") == "0.25.0", \
-        f"version.json moet '0.25.0' zijn, kreeg '{data.get('version')}'"
+    assert re.fullmatch(r"\d+\.\d+\.\d+", data.get("version", "")), \
+        f"version.json heeft geen geldige versie: '{data.get('version')}'"
     assert data.get("codename") == "Shamir", \
         f"version.json codename moet 'Shamir' zijn, kreeg '{data.get('codename')}'"

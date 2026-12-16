@@ -217,6 +217,9 @@ function pdfHorseApp() {
       try {
         const r = await fetch(this._apiUrl('/api/health'));
         if (r.ok) this.health = await r.json();
+        // v0.25.2: kopregel volgt de server (stond vast op v0.21.0 sinds 0.22); de kop valt buiten x-data
+        const kop = document.getElementById('pdfh-versie');
+        if (kop && r.ok && this.health.version) kop.textContent = `v${this.health.version} — ${this.health.codename}`;
         else this.health = { status: 'down', version: '?', codename: '?' };
       } catch {
         this.health = { status: 'offline', version: '?', codename: '?' };

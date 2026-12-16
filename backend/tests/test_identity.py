@@ -114,7 +114,7 @@ def test_index_html_loads_openpgp_with_sri() -> None:
 
 def test_index_html_loads_identity_js() -> None:
     src = INDEX_HTML.read_text(encoding="utf-8")
-    assert re.search(r"<script\s+src=['\"]js/identity\.js['\"]\s*>", src), \
+    assert re.search(r"<script\s+src=['\"]js/identity\.js(\?v=[\d.]+)?['\"]\s*>", src), \
         "index.html laadt js/identity.js niet"
 
 

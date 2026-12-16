@@ -3,6 +3,14 @@
 > Versie-historie. Formaat: [Keep a Changelog](https://keepachangelog.com/) op hoofdlijnen, met PDFHorse-eigen codenamen (thema: PDF-pioniers).
 > Bijgewerkt bij elke release. Datums = release naar `main`.
 
+## [v0.25.3-Shamir] — 2026-12-16
+
+### Bugfix
+
+- **Oude scripts na een uitrol:** nginx levert `js/*.js` en `css/*.css` met `max-age=604800, immutable`, terwijl
+  `index.html` `no-cache` is. Terugkerende bezoekers kregen zo de nieuwe pagina met scripts van vóór de uitrol (tot 7 dagen).
+  Nu laadt `index.html` ze met `?v=<versie>`; `test_cache_busting.py` bewaakt dat dat achtervoegsel gelijk is aan `version.json`.
+
 ## [v0.25.2-Shamir] — 2026-12-16
 
 ### Bugfix
